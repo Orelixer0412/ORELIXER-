@@ -1,0 +1,61 @@
+.primary-btn{
+
+background:linear-gradient(135deg,#0A3D62,#16A34A);
+
+color:white;
+
+border:none;
+
+padding:16px 34px;
+
+border-radius:50px;
+
+font-size:16px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:all .3s ease;
+
+box-shadow:0 10px 25px rgba(10,61,98,.25);
+
+}
+
+.primary-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 18px 40px rgba(10,61,98,.35);
+
+}
+
+.secondary-btn{
+
+background:white;
+
+color:#0A3D62;
+
+border:2px solid #0A3D62;
+
+padding:16px 34px;
+
+border-radius:50px;
+
+font-size:16px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:all .3s ease;
+
+}
+
+.secondary-btn:hover{
+
+background:#0A3D62;
+
+color:white;
+
+}
